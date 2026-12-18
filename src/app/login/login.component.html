@@ -14,7 +14,7 @@
               <span>Please enter your API token:</span>
             }
             @if (error()) {
-              <span class="error">Invalid API token, please re-enter:</span>
+              <span class="error">{{ error() }}</span>
             }
           </label>
         }
