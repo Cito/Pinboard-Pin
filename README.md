@@ -1,6 +1,8 @@
 Pinboard Pin Web Extension for Firefox
 --------------------------------------
 
+> **This project is retired.** Version 0.5.1 is the final release. It stays available on [Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/pinboard-pin/) for as long as it works, but there will be no further updates, security fixes or support. Developers are welcome to [fork it](#forking).
+
 Pinboard Pin is a web extension for pinning pages on [Pinboard](https://pinboard.in) with Firefox.
 
 Pinboard is a fast, no-nonsense bookmarking site for people who value privacy and speed. Note that while the Pinboard Pin extension is provided by its author as free and open source software, Pinboard is a separate, paid service and you need to sign up for an account in order to use it. The author of Pinboard Pin is not affiliated with the provider of the Pinboard service. For any questions regarding the Pinboard service itself, please contact the Pinboard support.
@@ -53,12 +55,22 @@ Development
 
 * Follow the instructions outlined in [DEVELOP.md](https://github.com/cito/Pinboard-Pin/blob/main/DEVELOP.md) if you want to build this extension on your own or run it in development mode.
 * Read my blog post [Web Extensions made with Angular](https://cito.github.io/blog/web-ext-with-angular/) to learn more about how and why this extension has been created.
-* Contact the author, open GitHub issues or send in pull requests to contribute.
+
+Forking
+-------
+
+This repository is archived, so issues and pull requests are closed. If you want to continue the development, you are welcome to fork the project under the terms of the [Mozilla Public License 2.0](LICENSE). Please note:
+
+* Publish your fork as a separate add-on, with its own name and its own add-on ID (`browser_specific_settings.gecko.id` in [src/manifest.json](src/manifest.json)). You may keep the icon, but a different one helps users to tell the add-ons apart.
+* The existing Mozilla Add-ons listing will not be transferred, and no co-maintainers will be added. This protects existing users, because whoever controls the listing can send updates to all of them.
+* Forks are independent projects. They are not reviewed or endorsed by the author of Pinboard Pin.
+
+[DEVELOP.md](DEVELOP.md) lists known issues and ideas for future development.
 
 Disclaimer
 ----------
 
-This project is an independent client for the Pinboard API and is not affiliated with, endorsed by, or supported by [Pinboard](https://pinboard.in). If the Pinboard API is slow or unavailable, this extension may also be slow or may not work. Please check the service status before reporting a bug.
+This project is an independent client for the Pinboard API and is not affiliated with, endorsed by, or supported by [Pinboard](https://pinboard.in). If the Pinboard API is slow or unavailable, this extension may also be slow or may not work. Please check the service status first.
 
 See Also
 --------
